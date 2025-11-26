@@ -1,0 +1,9 @@
+﻿time,buyer,seller,title,price,rating,saved_kg,scam,tx_id,book_id
+2025-09-26 17:56,,demo_seller,未命名書籍,320.0,,1.6,否,,book_8237b8afd3dc
+2025-09-27 09:53,,demo_seller,"From the List, Choose One",320.0,,1.6,否,,book_73eefbc227bf
+2025-09-27 12:47,,demo_seller,選擇一,320.0,,1.6,否,,book_7c5671951a9d
+2025-11-26 15:29,demo_buyer,seller_demo_0001,截圖 2025-11-25 上午10,320.0,,1.6,否,tx_8f0eb9cf2e,book_7fe00136d0b3
+2025-11-26 11:57,,seller_demo_0001,截圖 2025-11-25 上午10,320.0,,1.6,否,tx_5752f35f5a,book_a18ad6a3fdc0
+2025-11-26 15:12,,seller_demo_0001,截圖 2025-11-26 下午3,320.0,,1.6,否,tx_a01f77a3e8,book_f8a50c49ef33
+2025-11-26 15:46,,seller_demo_0001,未命名書籍,260.0,,1.6,否,tx_5b49326501,book_5a879acd8959
+2025-11-26 16:01,,seller_demo_0001,未命名書籍,400.0,,1.6,否,tx_6aa301781f,book_2a270554cc8b
